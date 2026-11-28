@@ -8,6 +8,8 @@ tags:
 ---
 # Cours - Terminal Linux, l'essentiel
 
+![[Terminal - vue d'ensemble.png]]
+
 Étape 1 du [[Parcours]]. But : être à l'aise dans un terminal Linux (WSL, un conteneur Docker, un serveur, un job de CI : c'est le même Linux partout).
 
 ## Les mots du cours

@@ -11,6 +11,8 @@ tags:
 ---
 # Cours - Git, les bases
 
+![[Git - vue d'ensemble.png]]
+
 > [!abstract] Objectifs
 > - Créer un dépôt
 > - Comprendre les trois zones de Git

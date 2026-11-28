@@ -13,6 +13,8 @@ tags:
 ---
 # Cours - Comment fonctionne un ordinateur
 
+![[Fondamentaux - vue d'ensemble.png]]
+
 > [!abstract] Objectifs
 > - Savoir ce que sont un bit, un octet, un Mo
 > - Expliquer le rôle du processeur, de la mémoire et du disque

@@ -11,6 +11,8 @@ tags:
 ---
 # Cours - TypeScript, du JavaScript typé
 
+![[TypeScript - vue d'ensemble.png]]
+
 > [!abstract] Objectifs
 > - Comprendre ce que TypeScript vérifie et quand
 > - Typer variables, fonctions et objets

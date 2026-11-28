@@ -13,6 +13,8 @@ tags:
 ---
 # Cours - Les bases de JavaScript
 
+![[JavaScript - vue d'ensemble.png]]
+
 > [!abstract] Objectifs
 > - Écrire et exécuter du JavaScript (console, fichier, page)
 > - Utiliser const, let, les types et les comparaisons strictes
