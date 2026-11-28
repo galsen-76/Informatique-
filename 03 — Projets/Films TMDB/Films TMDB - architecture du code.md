@@ -49,6 +49,20 @@ MesFilms.sln
 └── MesFilms.Tests            xUnit : les services, avec de faux repositories
 ```
 
+### Infrastructure, en clair
+
+Pense à un **restaurant** :
+
+| Projet | Au restaurant | Dans l'appli |
+| --- | --- | --- |
+| **Api** | le serveur : prend la commande, apporte l'assiette | les controllers |
+| **Core** | le chef et ses recettes : **ce qu'il faut faire** | les services, les règles, les interfaces |
+| **Infrastructure** | les fournisseurs et le frigo : **d'où viennent les choses** | la base (EF Core), TMDB (HttpClient), le hash, le JWT |
+
+Le chef dit « il me faut des tomates » (une **interface** : `IWatchlistRepository`). Il ne sait pas quel fournisseur les livre. Infrastructure, c'est le fournisseur (`WatchlistRepository`, qui utilise `AppDbContext`). On change de fournisseur sans changer la recette.
+
+**Comment savoir si un fichier va dans Infrastructure ?** Il parle à quelque chose **hors de ton code** : une base, une API externe, un fichier, une librairie de sécurité. Sinon, il va dans Core.
+
 ### Qui a le droit d'utiliser qui
 
 | Projet | Connaît | Ne connaît pas |
