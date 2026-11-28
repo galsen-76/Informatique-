@@ -1,0 +1,54 @@
+---
+type: projet
+statut: actif
+debut: 2026-11-28
+depot: 
+tags:
+  - projet
+---
+# Films TMDB
+
+> [!info] En une phrase
+> Ma liste de films : je cherche un film (TMDB), je l'ajoute à « à voir », puis je le marque « vu » avec ma note. Chaque compte ne voit que sa liste.
+
+Projet perso pour apprendre, pas pour être industrialisé. Je code moi-même, Claude m'aide par des indices.
+
+- Mes tickets : [[Tickets Films TMDB]]
+- Mes tâches : [[Tâches Films TMDB]]
+
+## Comment ça marche
+
+```mermaid
+flowchart TB
+  V[Front Vue] --> A[API .NET]
+  A --> T[TMDB]
+  A --> B[(PostgreSQL)]
+```
+
+La clé TMDB reste dans l'API : le front ne la voit jamais.
+
+## Les étapes et leurs notions
+
+Une étape = un ticket. **Nouveau** = Claude explique (un cours par étape dans 02 — Cours). **Déjà vu** = je retrouve seul dans mes notes.
+
+| Étape | Nouveau | Déjà vu |
+| --- | --- | --- |
+| 1. Poser le projet | solution .NET en plusieurs projets, dépôt GitLab perso | dotnet new, projet Vue, compose PostgreSQL |
+| 2. Chercher un film | HttpClient, appeler une API externe, garder une clé secrète (user-secrets) | controller, DTO de réponse, Zod |
+| 3. Créer un compte | hacher un mot de passe, inscription et connexion, JWT | entité, DbContext, migration, couches |
+| 4. Ma liste protégée | [Authorize], lire l'utilisateur dans le token (claims), « seulement mes films » | repository, clé étrangère, DTO |
+| 5. Connexion côté Vue | stocker le token, intercepteur axios, garde de route, CORS | services front, Zod |
+| 6. Rester connecté | refresh token, expiration, déconnexion | |
+| 7. Tout dans Docker | Dockerfile .NET multi-étapes, front servi par nginx | compose, image, volume |
+| 8. CI GitLab | .gitlab-ci.yml : build, tests, images | tests xUnit |
+
+## Questions
+- [ ] 
+
+## Ce que j'ai compris
+%% À remplir avec mes mots, étape par étape. %%
+- 
+
+## Liens
+- Dépôt GitLab : 
+- Documentation TMDB : https://developer.themoviedb.org/docs

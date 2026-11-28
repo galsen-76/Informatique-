@@ -7,6 +7,7 @@ tags:
 | Je veux… | J'ouvre |
 | --- | --- |
 | apprendre | [[Parcours]] : une étape = un cours |
+| mon projet perso (films) | [[Films TMDB]] : tickets et tâches en Kanban |
 | relire un ancien cours | **02 — Cours** |
 | une commande, une erreur, une fiche | le coffre Dev-Toolbox |
 | mon travail | [le coffre Travail](obsidian://open?vault=Travail&file=Aujourd%27hui) |
