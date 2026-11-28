@@ -4,28 +4,23 @@ const title = safeName((await tp.system.prompt("Titre du cours (ex. Les promesse
 const moduleFiles = app.vault.getMarkdownFiles()
   .filter(f => f.path.startsWith("99 — Archives/Modules/"))
   .map(f => f.basename).sort();
-const mod = (await tp.system.suggester(["— Aucun module —", ...moduleFiles], ["", ...moduleFiles], false, "Module du parcours")) || "";const conceptFiles = app.vault.getMarkdownFiles()
-  .filter(f => f.path.startsWith("03 — Concepts/") && f.basename !== "Concepts")
-  .map(f => f.basename).sort();
-const picked = [];
-while (true) {
-  const c = await tp.system.suggester(["✓ Terminé", ...conceptFiles.filter(x => !picked.includes(x))], ["", ...conceptFiles.filter(x => !picked.includes(x))], false, "Concepts liés (un par un)");
-  if (!c) break;
-  picked.push(c);
-}
-const folder = mod ? mod.replace(/^Module (\d+) - /, "$1 ") : "Divers";
+const mod = (await tp.system.suggester(["— Aucun module —", ...moduleFiles], ["", ...moduleFiles], false, "Module du parcours")) || "";const folder = mod ? mod.replace(/^Module (\d+) - /, "$1 ") : "Divers";
 await tp.file.move("02 — Cours/" + folder + "/Cours - " + title);
 -%>
 ---
 type: course
 order:
 module: <% mod ? `"[[${mod}]]"` : "" %>
-concepts:
-<% picked.length ? picked.map(c => `  - "[[${c}]]"`).join("\n") : "  []" %>
 tags:
   - cours
 ---
 # Cours - <% title %>
+
+## Les mots du cours
+
+| Mot | En une phrase |
+| --- | --- |
+|  |  |
 
 > [!abstract] Objectifs
 > - À la fin, je saurai…
@@ -55,6 +50,3 @@ flowchart LR
 
 ## Résumé
 Pas de résumé à écrire : si tu veux, fais un dessin Excalidraw qui relie les notions ci-dessous.
-
-## Concepts du cours
-<% picked.map(c => `[[${c}]]`).join(" · ") %>
