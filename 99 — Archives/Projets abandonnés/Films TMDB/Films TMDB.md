@@ -1,6 +1,7 @@
 ---
 type: projet
-statut: actif
+statut: abandonné
+fin: 2026-11-28
 debut: 2026-11-28
 depot: https://gitlab.com/exploration-project/tmdb
 tags:
