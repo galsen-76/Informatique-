@@ -6,19 +6,18 @@ kanban-plugin: board
 
 ## À faire
 
-- [ ] 1. Poser le projet #setup
-- [ ] 2. Chercher un film sur TMDB #tmdb
-- [ ] 3. Créer un compte et se connecter #compte
-- [ ] 4. Ma liste de films protégée #liste
-- [ ] 5. Connexion côté Vue #front-auth
-- [ ] 6. Rester connecté (refresh token) #refresh
+- [ ] 1. Poser le projet (front fait, reste le back) #setup
+- [ ] 2. Chercher un film sur TMDB (front fait, reste le back) #tmdb
+- [ ] 3. Créer un compte et se connecter (front fait, reste le back) #compte
+- [ ] 4. Ma liste de films protégée (front fait, reste le back) #liste
+- [ ] 6. Rester connecté (refresh token) (front fait, reste le back) #refresh
 - [ ] 7. Tout lancer avec Docker #docker
 - [ ] 8. CI GitLab #ci
-- [ ] 9. Après la V1 : favoris #favoris
-- [ ] 10. Après la V1 : collections #collections
-- [ ] 11. Après la V1 : historique #historique
-- [ ] 12. Après la V1 : séries #series
-- [ ] 13. Après la V1 : personnalités #personnes
+- [ ] 9. Après la V1 : favoris (front fait, reste le back) #favoris
+- [ ] 10. Après la V1 : collections (front fait, reste le back) #collections
+- [ ] 11. Après la V1 : historique (front fait, reste le back) #historique
+- [ ] 12. Après la V1 : séries (front fait, reste le back) #series
+- [ ] 13. Après la V1 : personnalités (front fait, reste le back) #personnes
 
 
 ## En cours
@@ -32,6 +31,7 @@ kanban-plugin: board
 ## Fait
 
 **Complete**
+- [x] 5. Connexion côté Vue (fait par Claude) #front-auth
 
 
 

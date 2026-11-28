@@ -11,11 +11,12 @@ tags:
 > [!info] En une phrase
 > Ma liste de films : je cherche un film (TMDB), je l'ajoute à « à voir », puis je le marque « vu » avec ma note. Chaque compte ne voit que sa liste.
 
-Projet perso pour apprendre, pas pour être industrialisé. Je code moi-même, Claude m'aide par des indices.
+Projet perso pour apprendre, pas pour être industrialisé. **Le front Vue est fait par Claude** (2026-11-28). Je code moi-même le backend .NET, le Dockerfile et la CI ; Claude m'aide par des indices.
 
 - Mes tickets : [[Tickets Films TMDB]]
 - Mes tâches : [[Tâches Films TMDB]]
 - L'architecture du code : [[Films TMDB - architecture du code]]
+- Ce que mon API doit renvoyer au front : [[Films TMDB - contrat d'API]]
 
 ## Les maquettes
 
@@ -55,7 +56,7 @@ Une étape = un ticket. **Nouveau** = Claude explique (un cours par étape dans 
 | 2. Chercher un film | HttpClient, appeler une API externe, garder une clé secrète (user-secrets) | controller, DTO de réponse, Zod |
 | 3. Créer un compte | hacher un mot de passe, inscription et connexion, JWT | entité, DbContext, migration, couches |
 | 4. Ma liste protégée | [Authorize], lire l'utilisateur dans le token (claims), « seulement mes films » | repository, clé étrangère, DTO |
-| 5. Connexion côté Vue | stocker le token, intercepteur axios, garde de route, CORS | services front, Zod |
+| 5. Connexion côté Vue | ✅ fait par Claude (token, intercepteur axios, garde de route ; proxy au lieu de CORS) | services front, Zod |
 | 6. Rester connecté | refresh token, expiration, déconnexion | |
 | 7. Tout dans Docker | Dockerfile .NET multi-étapes, front servi par nginx | compose, image, volume |
 | 8. CI GitLab | .gitlab-ci.yml : build, tests, images | tests xUnit |

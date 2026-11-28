@@ -137,7 +137,7 @@ src/
 | **Pinia** | l'état partagé : qui est connecté | oui |
 | **Axios** | les appels HTTP vers l'API | oui |
 | **Zod** | vérifie les réponses de l'API | oui |
-| **PrimeVue** + **PrimeIcons** | boutons, onglets, menus tout faits | oui |
+| **PrimeVue** + **PrimeIcons** | boutons, onglets, menus tout faits | non : Tailwind seul, plus simple |
 | **Tailwind CSS** | le style avec des classes (`p-4`, `rounded-xl`) | oui |
 | **Nginx** | sert le site dans Docker | oui, étape 7 |
 | Vue I18n, SignalR, WebAssembly | traductions, direct, C# dans le navigateur | non, pas besoin |
