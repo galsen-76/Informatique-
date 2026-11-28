@@ -2,7 +2,7 @@
 type: projet
 statut: actif
 debut: 2026-11-28
-depot: 
+depot: https://gitlab.com/exploration-project/tmdb
 tags:
   - projet
 ---
@@ -68,5 +68,6 @@ Une étape = un ticket. **Nouveau** = Claude explique (un cours par étape dans 
 - 
 
 ## Liens
-- Dépôt GitLab : 
+- Groupe GitLab : https://gitlab.com/exploration-project/tmdb
+- Dépôt du front : https://gitlab.com/exploration-project/tmdb/frontend
 - Documentation TMDB : https://developer.themoviedb.org/docs
