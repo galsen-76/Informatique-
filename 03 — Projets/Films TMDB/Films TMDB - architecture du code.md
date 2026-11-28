@@ -127,6 +127,21 @@ src/
 └── components/          les morceaux réutilisés : AppHeader, MovieCard, StarRating
 ```
 
+### Les outils du front (repris de DeepCompliance)
+
+| Outil | À quoi il sert | Ici |
+| --- | --- | --- |
+| **Vue 3** + **TypeScript** | le framework, avec des types | oui |
+| **Vite** | lance le site en dev, construit la version finale | oui |
+| **Vue Router** | une adresse = une page, et la garde « connecté » | oui |
+| **Pinia** | l'état partagé : qui est connecté | oui |
+| **Axios** | les appels HTTP vers l'API | oui |
+| **Zod** | vérifie les réponses de l'API | oui |
+| **PrimeVue** + **PrimeIcons** | boutons, onglets, menus tout faits | oui |
+| **Tailwind CSS** | le style avec des classes (`p-4`, `rounded-xl`) | oui |
+| **Nginx** | sert le site dans Docker | oui, étape 7 |
+| Vue I18n, SignalR, WebAssembly | traductions, direct, C# dans le navigateur | non, pas besoin |
+
 | Couche front | Fait | Ne fait jamais |
 | --- | --- | --- |
 | **View** | affiche une page, appelle un service ou le store | d'appel axios direct |
