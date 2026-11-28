@@ -15,6 +15,8 @@ Projet perso pour apprendre, pas pour être industrialisé. Je code moi-même, C
 
 - Mes tickets : [[Tickets Films TMDB]]
 - Mes tâches : [[Tâches Films TMDB]]
+- L'architecture du code : [[Films TMDB - architecture du code]]
+- Les maquettes des pages : https://claude.ai/artifact/WWPjvdwbt7icn1PN8Jy8m9
 
 ## Comment ça marche
 
@@ -33,7 +35,7 @@ Une étape = un ticket. **Nouveau** = Claude explique (un cours par étape dans 
 
 | Étape | Nouveau | Déjà vu |
 | --- | --- | --- |
-| 1. Poser le projet | solution .NET en plusieurs projets, dépôt GitLab perso | dotnet new, projet Vue, compose PostgreSQL |
+| 1. Poser le projet | solution .NET en 4 projets (voir l'architecture), dépôt GitLab perso | dotnet new, projet Vue, compose PostgreSQL |
 | 2. Chercher un film | HttpClient, appeler une API externe, garder une clé secrète (user-secrets) | controller, DTO de réponse, Zod |
 | 3. Créer un compte | hacher un mot de passe, inscription et connexion, JWT | entité, DbContext, migration, couches |
 | 4. Ma liste protégée | [Authorize], lire l'utilisateur dans le token (claims), « seulement mes films » | repository, clé étrangère, DTO |
