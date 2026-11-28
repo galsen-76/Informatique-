@@ -6,7 +6,9 @@ tags:
 ---
 # .NET - le plan
 
-![[NET - vue d'ensemble.png]]
+![[NET 1 - le CSharp - vue d'ensemble.png]]
+
+![[NET 2 - l'API web - vue d'ensemble.png]]
 
 > [!info] À quoi sert ce cours
 > Comprendre **n'importe quel backend .NET** : lire son code, le lancer, y ajouter une route. Chaque chapitre est court : à quoi ça sert, des exemples de code commentés, ce qu'il faut retenir, un piège. Les exemples suivent la même petite API de produits, du premier au dernier chapitre.

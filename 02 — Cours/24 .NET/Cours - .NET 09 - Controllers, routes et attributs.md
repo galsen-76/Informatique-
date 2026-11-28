@@ -10,6 +10,8 @@ tags:
 ---
 # 09 · Controllers, routes et attributs
 
+![[NET 2 - l'API web - vue d'ensemble.png]]
+
 > [!info] À quoi ça sert
 > Le **controller** est la porte d'entrée HTTP : il reçoit la requête, appelle le service, renvoie la réponse. Les **attributs** `[ ]` posés dessus disent à .NET quelle adresse, quelle méthode HTTP, d'où lire les données.
 
