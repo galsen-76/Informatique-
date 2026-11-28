@@ -13,6 +13,8 @@ tags:
 ---
 # Cours - Python, premiers pas
 
+![[Python - vue d'ensemble.png]]
+
 > [!abstract] Objectifs
 > - Installer Python et lancer un script
 > - Ranger des valeurs dans des variables et connaître leur type

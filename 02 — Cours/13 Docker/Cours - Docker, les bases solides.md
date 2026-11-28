@@ -16,6 +16,8 @@ tags:
 ---
 # Cours - Docker, les bases solides
 
+![[Docker - vue d'ensemble.png]]
+
 > [!abstract] Objectifs
 > - Expliquer client, démon, image, conteneur et registre, et comment ils s'enchaînent
 > - Construire une image et comprendre son cache
