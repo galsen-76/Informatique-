@@ -16,7 +16,23 @@ Projet perso pour apprendre, pas pour être industrialisé. Je code moi-même, C
 - Mes tickets : [[Tickets Films TMDB]]
 - Mes tâches : [[Tâches Films TMDB]]
 - L'architecture du code : [[Films TMDB - architecture du code]]
-- Les maquettes des pages : https://claude.ai/artifact/WWPjvdwbt7icn1PN8Jy8m9
+
+## Les maquettes
+
+[Ouvrir toutes les maquettes](https://claude.ai/artifact/WWPjvdwbt7icn1PN8Jy8m9) (bouton Play pour cliquer d'une page à l'autre)
+
+| Page | Lien |
+| --- | --- |
+| Connexion | [ouvrir](https://claude.ai/artifact/WWPjvdwbt7icn1PN8Jy8m9#artboard-Main) |
+| Inscription | [ouvrir](https://claude.ai/artifact/WWPjvdwbt7icn1PN8Jy8m9#artboard-Inscription) |
+| Accueil | [ouvrir](https://claude.ai/artifact/WWPjvdwbt7icn1PN8Jy8m9#artboard-Accueil) |
+| Explorer et recherche | [ouvrir](https://claude.ai/artifact/WWPjvdwbt7icn1PN8Jy8m9#artboard-Explorer) |
+| Fiche film | [ouvrir](https://claude.ai/artifact/WWPjvdwbt7icn1PN8Jy8m9#artboard-Film) |
+| Personnalité | [ouvrir](https://claude.ai/artifact/WWPjvdwbt7icn1PN8Jy8m9#artboard-Personne) |
+| Collections | [ouvrir](https://claude.ai/artifact/WWPjvdwbt7icn1PN8Jy8m9#artboard-Collections) |
+| Favoris | [ouvrir](https://claude.ai/artifact/WWPjvdwbt7icn1PN8Jy8m9#artboard-Favoris) |
+| Historique | [ouvrir](https://claude.ai/artifact/WWPjvdwbt7icn1PN8Jy8m9#artboard-Historique) |
+| Profil | [ouvrir](https://claude.ai/artifact/WWPjvdwbt7icn1PN8Jy8m9#artboard-Profil) |
 
 ## Comment ça marche
 
