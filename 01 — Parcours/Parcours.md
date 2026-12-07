@@ -35,4 +35,4 @@ Git : déjà à l'aise, pas dans le parcours.
 
 ## Parking
 Ce qui m'attire mais n'est pas l'étape en cours.
--
+- SonarQube (ticket de travail, lié à l'étape 7) : [[Cours - SonarQube, l'essentiel]]
